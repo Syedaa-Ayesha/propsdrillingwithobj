@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Quicksand", sans-serif;
+}
+.card-body{
+  min-height:100vh;
+  width: 90%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  row-gap: 20px;
+}
+.card {
+  height: max-content;
+  width: 294px;
+  padding: 16px 10px 0px 10px;
+  border-radius: 12px;
+box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.card #profile {
+  padding: 10px 20px;
+  display: flex;
+
+}
+
+.img {
+  margin-right: 10px;
+  height: 56px;
+  width: 56px;
+  border-radius: 50%;
+  box-shadow: 2px 2px 8px rgb(182, 182, 182);
+  position: relative;
+}
+
+.img img {
+  height: 48px;
+  width: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  position: absolute;
+  top: 4px;
+  left: 4px;
+}
+
+.names {
+  padding: 6px 14px;
+}
+
+.names h2 {
+  font-size: 1.15rem;
+  margin-bottom: 3px;
+}
+
+.names span {
+  color: rgb(163, 161, 161);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+#location {
+  padding: 8px 0;
+  display: flex;
+  justify-content: space-around;
+}
+#location .rating {
+  height: fit-content;
+  padding: 4px 15px;
+  background-color: rgb(79, 147, 79);
+  border-radius: 20px;
+}
+#location .address {
+  width: 60%;
+  
+}
+#location .address .adr{
+  padding-top: 6px;
+font-size: 14px;
+  font-weight: 800;
+}
+.exp {
+  margin: 12px 0;
+  font-size: 12px;
+}
+.exp div {
+  margin: 4px 0;
+}
+#expertise{
+  padding-left: 8px;
+}
+#expertise span{
+  font-size: 12px;
+  padding: 4px 8px;
+  background-color: rgb(179, 183, 184);
+  border-radius: 20px;
+  margin: 0 8px;
+  cursor: pointer;
+  font-weight: 400;
+}
+#booking{
+    padding: 26px 18px;
+  display: flex;
+  justify-content: space-between;
+}
+#booking .hr{
+font-size: 12px;
+color: gray;
+
+}
+#booking .hr :nth-child(1){
+  font-weight: 800;
+  font-size: 1rem;
+  color: black;
+}
+#booking .hr p{margin-bottom: 4px;}
+
+#booking .consult button{
+  border: none;
+  background-color: rgb(36, 81, 177);
+  color: white;
+  font-weight: 600;
+  border-radius: 20px;
+    padding: 12px 18px;
+}
