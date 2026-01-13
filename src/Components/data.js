@@ -19,7 +19,7 @@
     address: "California, USA",
     experience: "8+ years",
     consultations: "900+",
-    expertise: ["Anxiety", "ADHD", "Behavior Issues", "+3"],
+    expertise: ["Anxiety", "ADHD", "Abuse", "+3"],
     chargesPerHour: "$100",
     tag: "Online"
   },
@@ -31,7 +31,7 @@
     address: "Texas, USA",
     experience: "12+ years",
     consultations: "1500+",
-    expertise: ["Stress", "Depression", "Relationship Issues", "+5"],
+    expertise: ["Stress", "Depression", "PSTD", "+5"],
     chargesPerHour: "$130",
     tag: "Offline"
   },
@@ -67,25 +67,25 @@
     address: "Seattle, USA",
     experience: "6+ years",
     consultations: "700+",
-    expertise: ["Depression", "Stress", "Self-esteem", "+2"],
+    expertise: ["Depression", "Abuse", "s-esteem", "+2"],
     chargesPerHour: "$90",
     tag: "Online"
   },
   {
     image: "https://randomuser.me/api/portraits/men/47.jpg",
-    username: "Dr. Robert Taylor",
+    username: "Dr. Robert",
     profession: "Behavioral Psychologist",
     rating: 4.6,
     address: "Florida, USA",
     experience: "9+ years",
     consultations: "1100+",
-    expertise: ["Behavior Therapy", "Anxiety", "PTSD", "+4"],
+    expertise: ["Therapy", "Anxiety", "PTSD", "+4"],
     chargesPerHour: "$110",
     tag: "Offline"
   },
   {
     image: "https://randomuser.me/api/portraits/women/52.jpg",
-    username: "Dr. Sophia Martinez",
+    username: "Dr. Sophia ",
     profession: "Clinical Psychologist",
     rating: 4.8,
     address: "Los Angeles, USA",
@@ -103,7 +103,7 @@
     address: "Denver, USA",
     experience: "5+ years",
     consultations: "600+",
-    expertise: ["Stress", "Sleep Disorders", "Anxiety", "+2"],
+    expertise: ["Stress", "Disorders", "Anxiety", "+2"],
     chargesPerHour: "$85",
     tag: "Online"
   },
@@ -115,7 +115,7 @@
     address: "San Diego, USA",
     experience: "10+ years",
     consultations: "1000+",
-    expertise: ["PTSD", "Depression", "Couple Therapy", "+4"],
+    expertise: ["PTSD", "Depression", "Therapy", "+4"],
     chargesPerHour: "$125",
     tag: "Offline"
   }
